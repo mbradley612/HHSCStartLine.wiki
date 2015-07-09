@@ -24,4 +24,4 @@ We then configure the port for the EasyDAQ lights in Startline to be /dev/ttyUSB
 
 In order to be able to connect to the serial device, the startline user must be in the dialout group.
 
-   usermod -a -G startline dialout
+    usermod -a -G startline dialout
