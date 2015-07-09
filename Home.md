@@ -7,5 +7,5 @@ Software
 
 Hardware
 * Installation
-* Configuration
+[Configuration]
 
