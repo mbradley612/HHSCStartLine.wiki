@@ -9,4 +9,4 @@ In July 2015, we started to experience issues with the EasyDAQ relay disconnecti
 The standard approach is to configure a persistent name for an FTDI device based on the FTDI serial number, see [this blog entry](http://hintshop.ludvig.co.nz/show/persistent-names-usb-serial-devices/). Unfortunately, for some reason the EasyDaq relay does not report a serial number. However, as we only have one serial device we create a symbolic link based on the vendor and product
 
 
-    SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="0",SYMLINK+="ttyUSB.EasyDAQ" 
+     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="0",SYMLINK+="ttyUSB.EasyDAQ" 
