@@ -11,7 +11,7 @@ The standard approach is to configure a persistent name for an FTDI device based
 We create the following file /etc/udev/rules.d/99-usb-serial.rules
 
 
-     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="0",SYMLINK+="ttyUSB.EasyDAQ" 
+     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="ttyUSB.EasyDAQ" 
 
 This creates a symbolic link /dev/ttyUSB.EasyDAQ.
 
