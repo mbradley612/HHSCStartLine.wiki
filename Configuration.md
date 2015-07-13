@@ -30,6 +30,6 @@ In order to be able to connect to the serial device, the startline user must be 
 ## Fit-PC
 
 ### Overview
-Sensors
+[Sensors](sensors)
 Video output
 Audio
