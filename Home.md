@@ -6,6 +6,6 @@ Software
 * Developer notes
 
 Hardware
-* Installation
+* [Installation](Installation)
 * [Configuration](Configuration)
 
