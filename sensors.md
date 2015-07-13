@@ -4,12 +4,12 @@ In the summer of 2015, the sun shone and the race box got really hot. The Fit PC
 
 To monitor the Fit PC temperature, we installed two packages
 
-lm-sensors
-sensord
+    lm-sensors
+    sensord
 
 After installing lm-sensors, we ran sensors-detect and chose all the default options. This allows us to run
 
-sensors
+    sensors
 
 from the command line.
 
