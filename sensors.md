@@ -13,4 +13,4 @@ After installing lm-sensors, we ran sensors-detect and chose all the default opt
 
 from the command line.
 
-The sensord package writes the output of sensors to /var/log/syslog periodically. This will allow us to monitor the temperature in the future.
+The sensord package writes the output of sensors to /var/log/syslog periodically. This allows us to view historical temperatures and see what happens when the race box gets hot.
