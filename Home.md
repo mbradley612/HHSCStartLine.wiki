@@ -7,5 +7,5 @@ Software
 
 Hardware
 * [Installation](Installation)
-* [Configuration](Configuration)
+* [PC Configuration](PC Configuration)
 
