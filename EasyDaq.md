@@ -1,5 +1,3 @@
-EasyDAQ relay
-
 The EasyDAQ relay appears as a serial interface. Linux automatically allocates the device name. This is usually /dev/ttyUSB0 but not always. 
 
 In July 2015, we started to experience issues with the EasyDAQ relay disconnecting periodically and then reconnecting. On reconnect, the device name switched from /dev/ttyUSB0 to /dev/ttyUSB1.
