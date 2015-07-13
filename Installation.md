@@ -1,4 +1,4 @@
-There are five components to our hardware solution:
+There are six components to our hardware solution:
 
 * **PC** - we use a [Fit-PC](http://www.fit-pc.com/web/products/fit-pc2/), purchased from (http://www.tinygreenpc.com/). The PC was supplied with an SSD. Another time, we would choose a different hardware platform due to the challenge of running under Linux. Note that these devices are now end of life and "not recommended for new projects".
 * **Lights relay**. We use an [EasyDaq USB8PR2](http://www.easydaq.biz/PagesUSB/USB8PRSRFRAME.htm) 8 channel relay card. Each of the five lights used for the start sequence is wired to a relay switch on the EasyDaq card. As recommended by EasyDaq, we have a suppressor wired in _parallel_ with each light circuit to minimise surges as the lights go on and off.
