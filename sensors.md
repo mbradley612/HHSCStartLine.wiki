@@ -23,12 +23,37 @@ After installing lm-sensors, we ran sensors-detect and chose all the default opt
     If you have some drivers built into your kernel, the list above will
     contain too many modules. Skip the appropriate ones!
 
+We added coretemp and f71882fg to /etc/modules.
 
+This allows us to run sensors, producing the following output:
 
-This allows us to run
+    acpitz-virtual-0
+    Adapter: Virtual device
+    temp1:         +0.0°C  (crit = +127.0°C)
+    temp2:         +0.0°C  (crit = +95.0°C)
 
-    sensors
+    coretemp-isa-0000
+    Adapter: ISA adapter
+    Core 0:       +36.0°C  (crit = +90.0°C)
 
-from the command line.
+    f71808e-isa-0290
+    Adapter: ISA adapter
+    in0:          +1.65 V
+    in1:          +0.00 V
+    in2:          +0.00 V
+    in3:          +0.00 V
+    in4:          +1.09 V
+    in5:          +1.71 V
+    in7:          +1.66 V
+    in8:          +1.66 V
+    fan1:           0 RPM  ALARM
+    fan2:           0 RPM  ALARM
+    fan3:           0 RPM  ALARM
+    temp1:          FAULT  (high = +85.0°C, hyst = +81.0°C)
+                               (crit = +100.0°C, hyst = +96.0°C)  sensor = transistor
+    temp2:          FAULT  (high = +85.0°C, hyst = +81.0°C)
+                           (crit = +100.0°C, hyst = +96.0°C)  sensor = transistor
+
+The only temperature output is coretemp. Although critical is +90 degrees C, we suspect that if the coretemp is higher than ? 50 degrees, other components become unstable.
 
 The sensord package writes the output of sensors to /var/log/syslog periodically. This allows us to view historical temperatures and see what happens when the race box gets hot.
