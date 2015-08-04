@@ -56,4 +56,19 @@ This allows us to run sensors, producing the following output:
 
 The only temperature output is coretemp. Although critical is +90 degrees C, we suspect that if the coretemp is higher than ? 50 degrees, other components become unstable.
 
+To customise the output of sensors (and sensord's automatic logging in /var/log/syslog), we have created a customisation file at /etc/sensor.d/fitpc-sensors.conf
+
+    chip "f71808e-isa-0290"
+    
+            ignore fan1
+            ignore fan2
+            ignore fan3
+            ignore temp1
+            ignore temp2
+
+    chip "acpitz-virtual-0"
+            ignore temp1
+            ignore temp2
+
+
 The sensord package writes the output of sensors to /var/log/syslog periodically. This allows us to view historical temperatures and see what happens when the race box gets hot.
