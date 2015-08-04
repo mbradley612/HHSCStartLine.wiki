@@ -5,7 +5,27 @@ To monitor the Fit PC temperature, we installed two packages
     lm-sensors
     sensord
 
-After installing lm-sensors, we ran sensors-detect and chose all the default options. This allows us to run
+After installing lm-sensors, we ran sensors-detect and chose all the default options. sensors-detect reported the following:
+
+    Driver `f71882fg':
+    * ISA bus, address 0x295
+    Chip `Fintek F71808E Super IO Sensors' (confidence: 9)
+
+    Driver `coretemp':
+    * Chip `Intel digital thermal sensor' (confidence: 9)
+
+    To load everything that is needed, add this to /etc/modules:
+    #----cut here----
+    # Chip drivers
+    coretemp
+    f71882fg
+    #----cut here----
+    If you have some drivers built into your kernel, the list above will
+    contain too many modules. Skip the appropriate ones!
+
+
+
+This allows us to run
 
     sensors
 
