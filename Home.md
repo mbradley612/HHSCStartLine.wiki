@@ -1,7 +1,7 @@
 Welcome to the HHSCStartLine wiki!
 
 Software
-* [Installation](Software/Installation)
+* [Installation](Software_Installation)
 * Configuration
 * Developer notes
 
