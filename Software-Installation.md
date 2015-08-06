@@ -10,7 +10,7 @@ We have run Startline on
 Install ActiveState Python 2.7 32 bit from (http://www.activestate.com/activepython/downloads). You must use the 32 bit version as PyAudio does not support 64 bit python.
 
 ### PyAudio
-On Windows you'll need to install PyAudio. Download from (https://people.csail.mit.edu/hubert/pyaudio/).
+On Windows you'll need to install PyAudio. Download from (https://people.csail.mit.edu/hubert/pyaudio/). For Windows 8, you need the PyAudio binary from (http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio). Make sure you choose the right build for your version of Python.
 
 ### PySerial
 To install PySerial, open a command prompt and type
