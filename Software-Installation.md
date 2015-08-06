@@ -14,6 +14,7 @@ On Windows you'll need to install PyAudio. Download from (https://people.csail.m
 
 ### PySerial
 To install PySerial, open a command prompt and type
+
     pip install pyserial
 
 
