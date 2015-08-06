@@ -6,9 +6,11 @@ We have run Startline on
 
 
 ## Windows installation
+### Python
+Install ActiveState Python 2.7 32 bit from (http://www.activestate.com/activepython/downloads). You must use the 32 bit version as PyAudio does not support 64 bit python.
+
 ### PyAudio
 On Windows you'll need to install PyAudio. Download from (https://people.csail.mit.edu/hubert/pyaudio/).
-Note, the Windows install can have a problem looking for Python in the registry. Follow the fix at (http://stackoverflow.com/questions/3008509/python-version-2-6-required-which-was-not-found-in-the-registry)
 
 ## Mac installation
 ### Python
