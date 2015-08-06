@@ -6,7 +6,7 @@ We have run Startline on
 
 
 ## Windows installation
-# PyAudio
+### PyAudio
 On Windows you'll need to install PyAudio. Download from (https://people.csail.mit.edu/hubert/pyaudio/).
 Note, the Windows install can have a problem looking for Python in the registry. Follow the fix at (http://stackoverflow.com/questions/3008509/python-version-2-6-required-which-was-not-found-in-the-registry)
 
