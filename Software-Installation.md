@@ -12,6 +12,11 @@ Install ActiveState Python 2.7 32 bit from (http://www.activestate.com/activepyt
 ### PyAudio
 On Windows you'll need to install PyAudio. Download from (https://people.csail.mit.edu/hubert/pyaudio/).
 
+### PySerial
+To install PySerial, open a command prompt and type
+    pip install pyserial
+
+
 ## Mac installation
 ### Python
 The Python 2.7 included with MacOS 10.8 works fine.
