@@ -1,4 +1,0 @@
-## Delcom Button Configuration ##
-
-The Delcom USB button is configured as a keyboard to press F1 momentarily:
-
